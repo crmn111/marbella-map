@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "note": "Live unit availability per project; built by _build/refresh_availability.py. Prices exclude VAT unless the source says otherwise.",
  "projects": {
   "four-seasons-private-residences": {
@@ -172,7 +172,7 @@
   },
   "aida-marbella-by-bentley-home": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "0D",
@@ -210,7 +210,7 @@
       "https://wesellhomes.es/en/new-build/aida-furnished-by-bentley-home-marbella/"
      ],
      "asOf": "2026-12-07",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 2,
      "total": null,
      "note": "Price list of 7 December 2026",
@@ -224,7 +224,7 @@
       "https://santinahomes.com/new-developments/aida/"
      ],
      "asOf": "2026-12-06",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -238,7 +238,7 @@
       "https://www.roccabox.com/new-developments/marbella/aida-furnished-by-bentley-home"
      ],
      "asOf": "2026-10-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "Listed for sale (schema.org availability: PreOrder, 8 offers); no unit list published",
@@ -265,7 +265,7 @@
   },
   "villa-oria": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -287,7 +287,7 @@
       "https://www.roccabox.com/new-developments/marbella/villa-oria"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -313,7 +313,7 @@
   },
   "the-avenue-marbella": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 11",
@@ -506,7 +506,7 @@
       "https://wesellhomes.es/en/new-build/avenue-marbella/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 13,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -520,7 +520,7 @@
       "https://santinahomes.com/new-developments/avenue-marbella/"
      ],
      "asOf": "2026-11-08",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 13,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -534,7 +534,7 @@
       "https://www.roccabox.com/new-developments/marbella/the-avenue-marbella"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 13,
      "total": 26,
      "note": "",
@@ -560,7 +560,7 @@
   },
   "ocho-de-oro-versace-home": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Villa",
@@ -637,7 +637,7 @@
       "https://santinahomes.com/new-developments/ocho-de-oro/"
      ],
      "asOf": "2026-12-06",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 6,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -651,7 +651,7 @@
       "https://www.roccabox.com/new-developments/marbella/ocho-de-oro-by-versace"
      ],
      "asOf": "2026-11-08",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 6,
      "total": 8,
      "note": "",
@@ -677,7 +677,7 @@
   },
   "tierra-viva-lamborghini": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Villa",
@@ -742,7 +742,7 @@
       "https://santinahomes.com/new-developments/tierra-viva/"
      ],
      "asOf": "2026-11-27",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 6,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -756,7 +756,7 @@
       "https://www.roccabox.com/new-developments/benahavis/tierra-viva"
      ],
      "asOf": "2026-06-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "Listed for sale (schema.org availability: PreOrder, 53 offers); no unit list published",
@@ -782,7 +782,7 @@
   },
   "benahavis-villa-residences": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "5.1 GF",
@@ -819,11 +819,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/finca-de-jasmine-sky-villas-benahavis/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 2,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 1
     },
@@ -834,7 +834,7 @@
       "https://www.roccabox.com/new-developments/benahavis/finca-de-jasmine-sky-villas"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 2,
      "total": 5,
      "note": "",
@@ -861,7 +861,7 @@
   },
   "real-de-la-quinta-new-phase": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Penthouse",
@@ -905,7 +905,7 @@
       "https://www.engelvoelkers.com/es/es/projects/64336203-cc7a-5f02-8487-23c2a27bda54"
      ],
      "asOf": "",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": 28,
      "note": "",
@@ -932,7 +932,7 @@
   },
   "solenne": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Apartment",
@@ -998,7 +998,7 @@
       "https://alianzgroup.es/promociones/proyectos/solenne"
      ],
      "asOf": "",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 5,
      "total": null,
      "note": "Developer site",
@@ -1012,7 +1012,7 @@
       "https://wesellhomes.es/en/new-build/solenne-benahavis/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 9,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -1025,9 +1025,9 @@
      "urls": [
       "https://santinahomes.com/new-developments/solenne/"
      ],
-     "asOf": "",
-     "checked": "2026-12-07",
-     "available": null,
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
+     "available": 9,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
      "primary": false,
@@ -1040,7 +1040,7 @@
       "https://www.roccabox.com/new-developments/benahavis/solenne"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 9,
      "total": 20,
      "note": "",
@@ -1069,7 +1069,7 @@
   },
   "sotomar-by-the-sea": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 4",
@@ -1121,11 +1121,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/sotomar-by-the-sea-marbella/"
      ],
-     "asOf": "2026-11-30",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
      "available": 3,
      "total": null,
-     "note": "Price list of 30 November 2026",
+     "note": "Price list of 8 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -1136,7 +1136,7 @@
       "https://santinahomes.com/new-developments/sotomar-by-the-sea/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -1150,7 +1150,7 @@
       "https://www.roccabox.com/new-developments/marbella/sotomar-by-the-sea"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": 4,
      "note": "",
@@ -1176,7 +1176,7 @@
   },
   "royal-river": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "V1",
@@ -1311,7 +1311,7 @@
      "price": 3350000,
      "status": "available",
      "src": "https://wesellhomes.es/en/new-build/royal-river-marbella/",
-     "typeFrom": "Penthouse (labelled so by Santina Homes on 30 Nov 2026, before Santina delisted the project) — https://santinahomes.com/new-developments/royal-river/"
+     "typeFrom": "Santina Homes labels this unit a penthouse (Penthouse)"
     },
     {
      "id": "V15",
@@ -1325,7 +1325,7 @@
      "price": 3550000,
      "status": "available",
      "src": "https://wesellhomes.es/en/new-build/royal-river-marbella/",
-     "typeFrom": "Penthouse (labelled so by Santina Homes on 30 Nov 2026, before Santina delisted the project) — https://santinahomes.com/new-developments/royal-river/"
+     "typeFrom": "Santina Homes labels this unit a penthouse (Penthouse)"
     },
     {
      "id": "V16",
@@ -1339,7 +1339,7 @@
      "price": 4500000,
      "status": "available",
      "src": "https://wesellhomes.es/en/new-build/royal-river-marbella/",
-     "typeFrom": "Penthouse (labelled so by Santina Homes on 30 Nov 2026, before Santina delisted the project) — https://santinahomes.com/new-developments/royal-river/"
+     "typeFrom": "Santina Homes labels this unit a penthouse (Penthouse)"
     }
    ],
    "sources": [
@@ -1349,11 +1349,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/royal-river-marbella/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 12,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 3
     },
@@ -1363,13 +1363,13 @@
      "urls": [
       "https://santinahomes.com/new-developments/royal-river/"
      ],
-     "asOf": "",
-     "checked": "2026-12-07",
-     "available": null,
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
+     "available": 12,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
      "primary": false,
-     "penthousesAvailable": 0
+     "penthousesAvailable": 3
     },
     {
      "label": "Roccabox",
@@ -1378,7 +1378,7 @@
       "https://www.roccabox.com/new-developments/marbella/royal-river"
      ],
      "asOf": "2026-11-19",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 12,
      "total": 17,
      "note": "",
@@ -1407,7 +1407,7 @@
   },
   "serenity-hills": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "No.71",
@@ -2593,11 +2593,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/serenity-hills-marbella/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 84,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -2608,7 +2608,7 @@
       "https://www.roccabox.com/new-developments/marbella/serenity-hills"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 84,
      "total": 113,
      "note": "",
@@ -2691,7 +2691,7 @@
   },
   "nacare": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Vivienda 09",
@@ -2780,7 +2780,7 @@
       "https://wesellhomes.es/en/new-build/nacare-estepona/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 6,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -2793,13 +2793,13 @@
      "urls": [
       "https://santinahomes.com/new-developments/nacare/"
      ],
-     "asOf": "",
-     "checked": "2026-12-07",
-     "available": null,
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
+     "available": 6,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
      "primary": false,
-     "penthousesAvailable": 0
+     "penthousesAvailable": 1
     },
     {
      "label": "Roccabox",
@@ -2808,7 +2808,7 @@
       "https://www.roccabox.com/new-developments/estepona/nacare"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 6,
      "total": 20,
      "note": "",
@@ -3033,7 +3033,7 @@
   },
   "kalifornia": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "04-03-00-C",
@@ -3499,11 +3499,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/kalifornia-estepona/"
      ],
-     "asOf": "2026-12-01",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 35,
      "total": null,
-     "note": "Price list of 1 December 2026",
+     "note": "Price list of 7 December 2026",
      "primary": true,
      "penthousesAvailable": 3
     },
@@ -3513,9 +3513,9 @@
      "urls": [
       "https://santinahomes.com/new-developments/kalifornia/"
      ],
-     "asOf": "",
-     "checked": "2026-12-07",
-     "available": null,
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
+     "available": 35,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
      "primary": false,
@@ -3528,7 +3528,7 @@
       "https://www.roccabox.com/new-developments/estepona/kalifornia"
      ],
      "asOf": "2026-11-19",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 17,
      "total": 19,
      "note": "",
@@ -3559,7 +3559,7 @@
   },
   "amaris-villas": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "No.3",
@@ -3737,11 +3737,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/amaris-estepona/"
      ],
-     "asOf": "2026-11-23",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 12,
      "total": null,
-     "note": "Price list of 23 November 2026",
+     "note": "Price list of 7 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -3752,7 +3752,7 @@
       "https://www.roccabox.com/new-developments/estepona/amaris-villas"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 12,
      "total": 17,
      "note": "",
@@ -3778,7 +3778,7 @@
   },
   "swing-sea-villas": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "4-9A",
@@ -3943,7 +3943,7 @@
       "https://wesellhomes.es/en/new-build/swing-and-sea-villas-estepona/"
      ],
      "asOf": "2026-12-07",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 11,
      "total": null,
      "note": "Price list of 7 December 2026",
@@ -3957,7 +3957,7 @@
       "https://www.roccabox.com/new-developments/estepona/swing-sea-luxury-villas"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 11,
      "total": 15,
      "note": "",
@@ -3983,7 +3983,7 @@
   },
   "estepona-beach-access-apartments": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "1-1-0-A",
@@ -4159,7 +4159,7 @@
       "https://nuevaliving.com/property-la-resina-hillside-residences.html"
      ],
      "asOf": "",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 13,
      "total": 50,
      "note": "",
@@ -4189,7 +4189,7 @@
   },
   "st-regis-residences": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Ground floor",
@@ -4277,7 +4277,7 @@
       "https://santinahomes.com/new-developments/the-st-regis-residences/"
      ],
      "asOf": "2026-11-13",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 7,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -4335,7 +4335,7 @@
   },
   "nubay": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "12A",
@@ -4479,7 +4479,7 @@
       "https://wesellhomes.es/en/new-build/nubay-villas-manilva/"
      ],
      "asOf": "2026-12-04",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 10,
      "total": null,
      "note": "Price list of 4 December 2026",
@@ -4493,7 +4493,7 @@
       "https://santinahomes.com/new-developments/nubay/"
      ],
      "asOf": "2026-12-06",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 10,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -4508,7 +4508,7 @@
       "https://www.roccabox.com/new-developments/manilva/nubay-villas"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 10,
      "total": 70,
      "note": "",
@@ -4535,7 +4535,7 @@
   },
   "the-villas-of-sotogrande": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "HOUSE 5 / A'",
@@ -4868,7 +4868,7 @@
       "https://wesellhomes.es/en/new-build/las-villas-sotogrande/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 23,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -4882,7 +4882,7 @@
       "https://santinahomes.com/new-developments/las-villas-sotogrande/"
      ],
      "asOf": "2026-12-04",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 23,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -4896,7 +4896,7 @@
       "https://www.roccabox.com/new-developments/san-roque/las-villas-sotogrande"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 24,
      "total": 50,
      "note": "",
@@ -4922,7 +4922,7 @@
   },
   "lantana": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 7",
@@ -4974,11 +4974,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/lantana-mijas/"
      ],
-     "asOf": "2026-11-30",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": null,
-     "note": "Price list of 30 November 2026",
+     "note": "Price list of 7 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -4989,7 +4989,7 @@
       "https://santinahomes.com/new-developments/lantana/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 5,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -5003,7 +5003,7 @@
       "https://www.roccabox.com/new-developments/mijas-costa/lantana-villas"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": 7,
      "note": "",
@@ -5029,7 +5029,7 @@
   },
   "arosa": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "AO-50C",
@@ -5224,7 +5224,7 @@
       "https://wesellhomes.es/en/new-build/arosa-mijas/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 14,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -5237,9 +5237,9 @@
      "urls": [
       "https://santinahomes.com/new-developments/arosa/"
      ],
-     "asOf": "",
-     "checked": "2026-12-07",
-     "available": null,
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
+     "available": 14,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
      "primary": false,
@@ -5252,7 +5252,7 @@
       "https://www.roccabox.com/new-developments/mijas-costa/arosa"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 13,
      "total": 46,
      "note": "",
@@ -5279,7 +5279,7 @@
   },
   "emerald-view": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "2A12",
@@ -5515,7 +5515,7 @@
       "https://wesellhomes.es/en/new-build/emerald-view-mijas/"
      ],
      "asOf": "2026-11-25",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 17,
      "total": null,
      "note": "Price list of 25 November 2026",
@@ -5529,7 +5529,7 @@
       "https://santinahomes.com/new-developments/emerald-view-club-residences/"
      ],
      "asOf": "2026-11-23",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 18,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -5543,7 +5543,7 @@
       "https://www.roccabox.com/new-developments/mijas-pueblo/emerald-view"
      ],
      "asOf": "2026-09-25",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 19,
      "total": 62,
      "note": "",
@@ -5570,7 +5570,7 @@
   },
   "villas-sirocco": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa B",
@@ -5623,7 +5623,7 @@
       "https://wesellhomes.es/en/new-build/sirocco-villas-marbella/"
      ],
      "asOf": "2026-11-06",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": null,
      "note": "Price list of 6 November 2026",
@@ -5636,9 +5636,9 @@
      "urls": [
       "https://santinahomes.com/new-developments/villas-sirocco/"
      ],
-     "asOf": "",
-     "checked": "2026-12-07",
-     "available": null,
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
+     "available": 3,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
      "primary": false,
@@ -5651,7 +5651,7 @@
       "https://www.roccabox.com/new-developments/marbella/villas-sirocco"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": 4,
      "note": "",
@@ -5677,7 +5677,7 @@
   },
   "cerquilla-39-b": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Cerquilla 39 B",
@@ -5700,7 +5700,7 @@
       "https://www.roccabox.com/new-developments/marbella/cerquilla-39-b"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -5726,7 +5726,7 @@
   },
   "solara-iii": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -5749,7 +5749,7 @@
       "https://www.roccabox.com/new-developments/marbella/solara-iii"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -5775,7 +5775,7 @@
   },
   "cabopino-gardens-villa-11": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 11",
@@ -5798,7 +5798,7 @@
       "https://www.roccabox.com/new-developments/marbella/cabopino-gardens-villa-11"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -5824,7 +5824,7 @@
   },
   "villa-azahar-de-nagueles": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -5847,7 +5847,7 @@
       "https://www.roccabox.com/new-developments/marbella/villa-azahar-de-nagueles"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -5873,7 +5873,7 @@
   },
   "solara-i": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -5896,7 +5896,7 @@
       "https://www.roccabox.com/new-developments/marbella/solara-i"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -5922,7 +5922,7 @@
   },
   "dunique-marbella": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "DU-202",
@@ -5962,7 +5962,7 @@
       "https://wesellhomes.es/en/new-build/dunique-marbella-villas/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 2,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -5975,9 +5975,9 @@
      "urls": [
       "https://santinahomes.com/new-developments/dunique-marbella/"
      ],
-     "asOf": "",
-     "checked": "2026-12-07",
-     "available": null,
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
+     "available": 2,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
      "primary": false,
@@ -5990,7 +5990,7 @@
       "https://www.roccabox.com/new-developments/marbella/dunique-marbella"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 63,
      "note": "",
@@ -6016,7 +6016,7 @@
   },
   "villa-liria": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -6038,7 +6038,7 @@
       "https://www.roccabox.com/new-developments/marbella/villa-liria"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6064,7 +6064,7 @@
   },
   "cabopino-gardens-villa-8": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 8",
@@ -6087,7 +6087,7 @@
       "https://www.roccabox.com/new-developments/marbella/cabopino-gardens-villa-8"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6113,7 +6113,7 @@
   },
   "villa-cascada": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -6136,7 +6136,7 @@
       "https://www.roccabox.com/new-developments/marbella/villa-cascada"
      ],
      "asOf": "2026-11-08",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6162,7 +6162,7 @@
   },
   "contemporary-design-led-villa-in-marbella-s-golden-mile": {
    "level": "project",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [],
    "sources": [
     {
@@ -6172,7 +6172,7 @@
       "https://www.roccabox.com/new-developments/marbella/contemporary-design-led-villa-in-marbella-s-golden-mile"
      ],
      "asOf": "2026-07-22",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "Listed for sale (schema.org availability: PreOrder, 1 offers); no unit list published",
@@ -6200,7 +6200,7 @@
   },
   "villa-evania": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -6223,7 +6223,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-evania"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6249,7 +6249,7 @@
   },
   "villa-lyra": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -6271,7 +6271,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-lyra"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6297,7 +6297,7 @@
   },
   "villa-40-monte-mayor": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 40",
@@ -6320,7 +6320,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-40-monte-mayor"
      ],
      "asOf": "2026-08-12",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6346,7 +6346,7 @@
   },
   "villa-azahar-real": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa Azahar Real",
@@ -6368,7 +6368,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-azahar-real"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6394,7 +6394,7 @@
   },
   "monte-mayor-villas": {
    "level": "project",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [],
    "sources": [
     {
@@ -6404,7 +6404,7 @@
       "https://www.roccabox.com/new-developments/benahavis/monte-mayor-villas"
      ],
      "asOf": "2026-09-07",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "Listed for sale (schema.org availability: PreOrder, 4 offers); no unit list published",
@@ -6432,7 +6432,7 @@
   },
   "villa-salvia": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa Salvia",
@@ -6455,7 +6455,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-salvia"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6481,7 +6481,7 @@
   },
   "villa-marvel": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -6504,7 +6504,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-marvel"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6530,7 +6530,7 @@
   },
   "villa-evania-real": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Villa",
@@ -6551,7 +6551,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-evania-real"
      ],
      "asOf": "2026-11-10",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6577,7 +6577,7 @@
   },
   "villa-lyra-real": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa Lyra Real",
@@ -6599,7 +6599,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-lyra-real"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6625,7 +6625,7 @@
   },
   "villa-selene-luxe": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -6647,7 +6647,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-selene-luxe"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6673,7 +6673,7 @@
   },
   "villa-akasia": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -6695,7 +6695,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-akasia"
      ],
      "asOf": "2026-11-13",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6721,7 +6721,7 @@
   },
   "vitae-villas-villa-c9": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa C9",
@@ -6744,7 +6744,7 @@
       "https://www.roccabox.com/new-developments/benahavis/vitae-villas-villa-c9"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6770,7 +6770,7 @@
   },
   "vitae-villas-villa-c8": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa C8",
@@ -6793,7 +6793,7 @@
       "https://www.roccabox.com/new-developments/benahavis/vitae-villas-villa-c8"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6819,7 +6819,7 @@
   },
   "villa-forest-edge": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -6843,11 +6843,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/el-bosque-ii-villa-forest-edge-benahavis/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -6858,7 +6858,7 @@
       "https://www.roccabox.com/new-developments/benahavis/el-bosque-phase-ii-villa-forest-edge"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -6884,7 +6884,7 @@
   },
   "ocyan-luxury-villas": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Villa",
@@ -6961,7 +6961,7 @@
       "https://santinahomes.com/new-developments/ocyan-villas/"
      ],
      "asOf": "2026-11-08",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 6,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -6975,7 +6975,7 @@
       "https://www.roccabox.com/new-developments/estepona/ocyan-luxury-villas"
      ],
      "asOf": "2026-09-29",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 6,
      "total": 12,
      "note": "",
@@ -7001,7 +7001,7 @@
   },
   "tyrian-residences": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "T1-109-Tyros",
@@ -7193,11 +7193,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/tyrian-residences-estepona/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 14,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 4
     },
@@ -7208,7 +7208,7 @@
       "https://santinahomes.com/new-developments/tyrian/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 16,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -7222,7 +7222,7 @@
       "https://www.roccabox.com/new-developments/estepona/tyrian-residences"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 14,
      "total": 40,
      "note": "",
@@ -7251,62 +7251,62 @@
   },
   "biubay": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
-     "id": "6",
      "type": "Apartment",
+     "label": "Apartment",
      "beds": 4,
      "baths": 4,
-     "built": 391,
-     "terrace": 137,
-     "price": 0,
+     "built": 299,
+     "terrace": 256,
+     "price": 6500000,
      "status": "available",
-     "src": "https://www.roccabox.com/new-developments/estepona/biubay"
+     "src": "https://santinahomes.com/new-developments/biubay/"
     },
     {
-     "id": "7",
      "type": "Apartment",
+     "label": "Apartment",
      "beds": 4,
      "baths": 4,
-     "built": 258,
-     "terrace": 62,
-     "price": 0,
+     "built": 286,
+     "terrace": 132,
+     "price": 6900000,
      "status": "available",
-     "src": "https://www.roccabox.com/new-developments/estepona/biubay"
+     "src": "https://santinahomes.com/new-developments/biubay/"
     },
     {
-     "id": "8",
      "type": "Apartment",
+     "label": "Apartment",
      "beds": 4,
      "baths": 4,
-     "built": 285,
-     "terrace": 62,
-     "price": 0,
+     "built": 286,
+     "terrace": 132,
+     "price": 6900000,
      "status": "available",
-     "src": "https://www.roccabox.com/new-developments/estepona/biubay"
+     "src": "https://santinahomes.com/new-developments/biubay/"
     },
     {
-     "id": "4",
      "type": "Apartment",
+     "label": "Apartment",
      "beds": 4,
      "baths": 4,
-     "built": 288,
-     "terrace": 47,
-     "price": 0,
+     "built": 289,
+     "terrace": 169,
+     "price": 7500000,
      "status": "available",
-     "src": "https://www.roccabox.com/new-developments/estepona/biubay"
+     "src": "https://santinahomes.com/new-developments/biubay/"
     },
     {
-     "id": "2",
      "type": "Apartment",
+     "label": "Apartment",
      "beds": 4,
      "baths": 4,
-     "built": 288,
-     "terrace": 47,
-     "price": 0,
+     "built": 289,
+     "terrace": 169,
+     "price": 9000000,
      "status": "available",
-     "src": "https://www.roccabox.com/new-developments/estepona/biubay"
+     "src": "https://santinahomes.com/new-developments/biubay/"
     }
    ],
    "sources": [
@@ -7316,12 +7316,12 @@
      "urls": [
       "https://santinahomes.com/new-developments/biubay/"
      ],
-     "asOf": "",
-     "checked": "2026-12-07",
-     "available": null,
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
+     "available": 5,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
-     "primary": false,
+     "primary": true,
      "penthousesAvailable": 0
     },
     {
@@ -7331,11 +7331,11 @@
       "https://www.roccabox.com/new-developments/estepona/biubay"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 5,
      "total": 10,
      "note": "",
-     "primary": true,
+     "primary": false,
      "penthousesAvailable": 0
     }
    ],
@@ -7344,6 +7344,8 @@
    "total": 10,
    "reserved": null,
    "sold": null,
+   "priceMin": 6500000,
+   "priceMax": 9000000,
    "penthouse": {
     "available": 0,
     "priceMin": 0,
@@ -7355,7 +7357,7 @@
   },
   "villa-infinity": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -7379,11 +7381,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/villa-infinity-casares/"
      ],
-     "asOf": "2026-11-30",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
-     "note": "Price list of 30 November 2026",
+     "note": "Price list of 7 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -7394,7 +7396,7 @@
       "https://www.roccabox.com/new-developments/casares/villa-infinity"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -7420,7 +7422,7 @@
   },
   "cortijo-i-cortesin-hill-club": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -7441,7 +7443,7 @@
       "https://www.roccabox.com/new-developments/casares/cortijo-i-cortesin-hill-club"
      ],
      "asOf": "2026-11-11",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -7467,7 +7469,7 @@
   },
   "villa-natalie": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -7490,7 +7492,7 @@
       "https://www.roccabox.com/new-developments/manilva/villa-natalie"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -7516,7 +7518,7 @@
   },
   "villa-tierra": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -7540,11 +7542,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/villa-tierra-almenara-golf-sotogrande/"
      ],
-     "asOf": "2026-12-01",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
-     "note": "Price list of 1 December 2026",
+     "note": "Price list of 8 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -7555,7 +7557,7 @@
       "https://www.roccabox.com/new-developments/san-roque/villa-tierra"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -7581,7 +7583,7 @@
   },
   "villa-halo": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "15",
@@ -7604,7 +7606,7 @@
       "https://www.roccabox.com/new-developments/san-roque/villa-halo"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -7706,7 +7708,7 @@
   },
   "project-vivaldi-sierra-blanca": {
    "level": "project",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [],
    "sources": [
     {
@@ -7717,7 +7719,7 @@
       "https://www.roccabox.com/new-developments/marbella/vivaldi-ii"
      ],
      "asOf": "2026-06-05",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "Listed for sale (schema.org availability: PreOrder, 1 offers); no unit list published",
@@ -7745,7 +7747,7 @@
   },
   "the-hills-14": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -7768,7 +7770,7 @@
       "https://www.roccabox.com/new-developments/benahavis/the-hills-14"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -7873,7 +7875,7 @@
   },
   "villa-noon-the-fifteen": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "12",
@@ -7896,7 +7898,7 @@
       "https://wesellhomes.es/en/new-build/villa-noon-sotogrande/"
      ],
      "asOf": "",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "",
@@ -7910,7 +7912,7 @@
       "https://www.roccabox.com/new-developments/san-roque/villa-noon"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -7936,7 +7938,7 @@
   },
   "villa-dune-la-gran-reserva": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -7960,11 +7962,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/villa-dune-the-fifteen-sotogrande/"
      ],
-     "asOf": "2026-12-01",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
-     "note": "Price list of 1 December 2026",
+     "note": "Price list of 8 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -7975,7 +7977,7 @@
       "https://www.roccabox.com/new-developments/san-roque/villa-dune"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -8024,7 +8026,7 @@
   },
   "villa-maximus-marbella-club": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "villa",
@@ -8046,7 +8048,7 @@
       "https://www.roccabox.com/new-developments/benahavis/villa-maximus"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 1,
      "note": "",
@@ -8072,7 +8074,7 @@
   },
   "el-madronal-villa-tiffany-hope": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa Hope",
@@ -8108,7 +8110,7 @@
       "https://www.roccabox.com/new-developments/benahavis/el-madronal-villas-villa-tiffany"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 2,
      "total": 2,
      "note": "",
@@ -8162,7 +8164,7 @@
   },
   "el-bosque-ii": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa",
@@ -8201,11 +8203,11 @@
       "https://wesellhomes.es/en/new-build/el-bosque-ii-villa-stonehaven-benahavis/",
       "https://wesellhomes.es/en/new-build/el-bosque-ii-villa-forest-bay-benahavis/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 2,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -8216,7 +8218,7 @@
       "https://santinahomes.com/new-developments/el-bosque-ii/"
      ],
      "asOf": "2026-11-07",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -8232,7 +8234,7 @@
       "https://www.roccabox.com/new-developments/benahavis/el-bosque-phase-ii-villa-pine-crest"
      ],
      "asOf": "2026-07-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": 3,
      "note": "",
@@ -8258,7 +8260,7 @@
   },
   "the-collection-camojan": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Villa",
@@ -8324,7 +8326,7 @@
       "https://santinahomes.com/new-developments/the-collection-camojan/"
      ],
      "asOf": "2026-12-06",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 5,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -8338,7 +8340,7 @@
       "https://www.roccabox.com/new-developments/marbella/camojan-six-villas"
      ],
      "asOf": "2026-08-31",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "Listed for sale (schema.org availability: PreOrder, 6 offers); no unit list published",
@@ -8364,7 +8366,7 @@
   },
   "aurea-villas": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "VILLA 1",
@@ -8458,11 +8460,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/aurea-villas-estepona/"
      ],
-     "asOf": "2026-12-01",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 6,
      "total": null,
-     "note": "Price list of 1 December 2026",
+     "note": "Price list of 7 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -8472,9 +8474,9 @@
      "urls": [
       "https://santinahomes.com/new-developments/aurea-villas/"
      ],
-     "asOf": "2026-11-30",
-     "checked": "2026-12-07",
-     "available": 6,
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
+     "available": 5,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
      "primary": false,
@@ -8487,7 +8489,7 @@
       "https://www.roccabox.com/new-developments/estepona/aurea-villas"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 7,
      "total": 10,
      "note": "",
@@ -8513,7 +8515,7 @@
   },
   "seven-diamonds": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 6",
@@ -8593,11 +8595,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/seven-diamonds-estepona/"
      ],
-     "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-10",
+     "checked": "2026-12-10",
      "available": 5,
      "total": null,
-     "note": "Price list of 3 December 2026",
+     "note": "Price list of 10 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -8608,7 +8610,7 @@
       "https://santinahomes.com/new-developments/seven-diamonds/"
      ],
      "asOf": "2026-12-06",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 4,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -8622,7 +8624,7 @@
       "https://www.roccabox.com/new-developments/estepona/seven-diamonds"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 5,
      "total": 7,
      "note": "",
@@ -8648,7 +8650,7 @@
   },
   "marine-hills-the-villas": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "113",
@@ -8770,11 +8772,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/marine-hills-the-villas-estepona/"
      ],
-     "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-10",
+     "checked": "2026-12-10",
      "available": 8,
      "total": null,
-     "note": "Price list of 3 December 2026",
+     "note": "Price list of 10 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -8785,7 +8787,7 @@
       "https://www.roccabox.com/new-developments/estepona/marine-hills-villas"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 8,
      "total": 9,
      "note": "",
@@ -8811,7 +8813,7 @@
   },
   "vista-lago-residences": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa Number 9",
@@ -8863,11 +8865,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/vista-lago-residences-benahavis/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 3,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -8878,7 +8880,7 @@
       "https://www.roccabox.com/new-developments/benahavis/vista-lago-residences"
      ],
      "asOf": "2026-11-18",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 3,
      "total": 7,
      "note": "",
@@ -8927,7 +8929,7 @@
   },
   "noura-villas": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "VILLA 1",
@@ -8966,11 +8968,11 @@
       "https://wesellhomes.es/en/new-build/noura-villas-moon-marbella/",
       "https://wesellhomes.es/en/new-build/noura-villas-sky-marbella/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 2,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -8981,7 +8983,7 @@
       "https://santinahomes.com/new-developments/noura/"
      ],
      "asOf": "2026-11-30",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 2,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -8995,7 +8997,7 @@
       "https://www.roccabox.com/new-developments/marbella/noura-villas"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 2,
      "total": 3,
      "note": "",
@@ -9021,7 +9023,7 @@
   },
   "balcon-del-mediterraneo": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "GATE 2",
@@ -9343,11 +9345,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/balcon-del-mediterraneo-estepona/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 24,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 7
     },
@@ -9358,7 +9360,7 @@
       "https://santinahomes.com/new-developments/balcon-del-mediterraneo/"
      ],
      "asOf": "2026-12-06",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 24,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -9372,7 +9374,7 @@
       "https://www.roccabox.com/new-developments/estepona/balcon-del-mediterraneo"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 25,
      "total": 36,
      "note": "",
@@ -9399,7 +9401,7 @@
   },
   "villas-monte-palatino": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "R190-B",
@@ -9465,11 +9467,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/villas-monte-palatino-estepona/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 4,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -9480,7 +9482,7 @@
       "https://www.roccabox.com/new-developments/estepona/villas-monte-palatino"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 4,
      "total": 5,
      "note": "",
@@ -9506,7 +9508,7 @@
   },
   "azurean-marbella": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "B3-55",
@@ -9873,7 +9875,7 @@
       "https://wesellhomes.es/en/new-build/azurean-marbella-destinations-by-hyatt-benahavis/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 27,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -9887,7 +9889,7 @@
       "https://www.roccabox.com/new-developments/benahavis/azurean-marbella"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 27,
      "total": 133,
      "note": "",
@@ -9914,7 +9916,7 @@
   },
   "villa-awa-elviria": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 3",
@@ -9938,11 +9940,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/villa-awa-marbella/"
      ],
-     "asOf": "2026-12-01",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
-     "note": "Price list of 1 December 2026",
+     "note": "Price list of 8 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -9953,7 +9955,7 @@
       "https://www.roccabox.com/new-developments/marbella/villa-awa"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "Listed for sale (schema.org availability: PreOrder, 1 offers); no unit list published",
@@ -9979,7 +9981,7 @@
   },
   "agua-bel-air": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "G.1",
@@ -10003,11 +10005,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/agua-turnkey-delivery-estepona/"
      ],
-     "asOf": "2026-11-27",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
-     "note": "Price list of 27 November 2026",
+     "note": "Price list of 7 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     }
@@ -10030,7 +10032,7 @@
   },
   "lyra-residences": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "LYR-08",
@@ -10111,7 +10113,7 @@
       "https://wesellhomes.es/en/new-build/lyra-residences-estepona/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 5,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -10125,7 +10127,7 @@
       "https://www.roccabox.com/new-developments/benahavis/lyra-residences"
      ],
      "asOf": "2026-11-10",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 5,
      "total": 15,
      "note": "",
@@ -10151,7 +10153,7 @@
   },
   "aruna-cabopino": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Ground floor",
@@ -10173,7 +10175,7 @@
       "https://santinahomes.com/new-developments/aruna/"
      ],
      "asOf": "2026-11-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -10187,7 +10189,7 @@
       "https://www.roccabox.com/new-developments/marbella/aruna-cabopino-golf"
      ],
      "asOf": "2026-11-10",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": 12,
      "note": "",
@@ -10243,7 +10245,7 @@
   },
   "alcantara-del-mar-villas": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "VILLA 3",
@@ -10407,11 +10409,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/alcantara-del-mar-villas-marbella/"
      ],
-     "asOf": "2026-11-30",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 11,
      "total": null,
-     "note": "Price list of 30 November 2026",
+     "note": "Price list of 7 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     },
@@ -10422,7 +10424,7 @@
       "https://www.roccabox.com/new-developments/marbella/alcantara-del-mar-villas"
      ],
      "asOf": "2026-11-17",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 11,
      "total": 11,
      "note": "",
@@ -10448,7 +10450,7 @@
   },
   "imagine-bel-air": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 05",
@@ -10515,7 +10517,7 @@
       "https://wesellhomes.es/en/new-build/imagine-estepona/"
      ],
      "asOf": "2026-12-04",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 4,
      "total": null,
      "note": "Price list of 4 December 2026",
@@ -10529,7 +10531,7 @@
       "https://santinahomes.com/new-developments/imagine/"
      ],
      "asOf": "",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": null,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -10543,7 +10545,7 @@
       "https://www.roccabox.com/new-developments/estepona/imagine"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 4,
      "total": 6,
      "note": "",
@@ -10569,7 +10571,7 @@
   },
   "asperia-heights": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "B5-B-0.1",
@@ -10852,11 +10854,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/asperia-heights-estepona/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 21,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 7
     },
@@ -10867,7 +10869,7 @@
       "https://www.roccabox.com/new-developments/estepona/asperia-heights"
      ],
      "asOf": "2026-11-21",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 21,
      "total": 21,
      "note": "",
@@ -11038,7 +11040,7 @@
   },
   "spinto-hills": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Villa",
@@ -11126,7 +11128,7 @@
       "https://santinahomes.com/new-developments/spinto-hills/"
      ],
      "asOf": "2026-11-24",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 7,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -11153,7 +11155,7 @@
   },
   "the-view-marbella-phase-2-3": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "V2-613",
@@ -11364,11 +11366,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/the-view-marbella-phase-2-3/"
      ],
-     "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-08",
+     "checked": "2026-12-10",
      "available": 15,
      "total": null,
-     "note": "Price list of 3 December 2026",
+     "note": "Price list of 8 December 2026",
      "primary": true,
      "penthousesAvailable": 5
     }
@@ -11394,7 +11396,7 @@
   },
   "altura-residences": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "type": "Villa",
@@ -11449,7 +11451,7 @@
       "https://santinahomes.com/new-developments/altura-residences/"
      ],
      "asOf": "2026-11-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 4,
      "total": null,
      "note": "“Built” as listed by Santina (may include terraces)",
@@ -11601,7 +11603,7 @@
   },
   "aura-cabopino": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa 1",
@@ -11625,11 +11627,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/aura-cabopino-marbella/"
      ],
-     "asOf": "2026-11-30",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
-     "note": "Price list of 30 November 2026",
+     "note": "Price list of 7 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     }
@@ -11652,7 +11654,7 @@
   },
   "horizonte-village-the-villas": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "VILLA 16",
@@ -11943,7 +11945,7 @@
       "https://wesellhomes.es/en/new-build/horizonte-village-the-villas-mijas/"
      ],
      "asOf": "2026-12-03",
-     "checked": "2026-12-07",
+     "checked": "2026-12-10",
      "available": 20,
      "total": null,
      "note": "Price list of 3 December 2026",
@@ -11969,7 +11971,7 @@
   },
   "el-quejigal": {
    "level": "unit",
-   "lastChecked": "2026-12-07",
+   "lastChecked": "2026-12-10",
    "units": [
     {
      "id": "Villa R5206324",
@@ -11993,11 +11995,11 @@
      "urls": [
       "https://wesellhomes.es/en/new-build/el-quejigal-benahavis/"
      ],
-     "asOf": "2026-12-02",
-     "checked": "2026-12-07",
+     "asOf": "2026-12-09",
+     "checked": "2026-12-10",
      "available": 1,
      "total": null,
-     "note": "Price list of 2 December 2026",
+     "note": "Price list of 9 December 2026",
      "primary": true,
      "penthousesAvailable": 0
     }
